@@ -4,8 +4,13 @@
   "version": "v3.0.2",
   "commit_sha": "f9feeb5d4334294e96686b81150fca5ebbff8255",
   "url": "https://github.com/remarkablegames/setup-butler",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/remarkablegames/setup-butler/v3.0.2/sha256-2d02a20a2440b3a692fa0d8fecbf9e9477aba89a30c8935e284219f4056b5e22.tar.gz",
+    "sha256": "2d02a20a2440b3a692fa0d8fecbf9e9477aba89a30c8935e284219f4056b5e22",
+    "size_bytes": 162058
+  }
 }
